@@ -5,6 +5,8 @@
 > **Privacy First**: Files are processed in memory using stream-based hashing. We never store your files—only their cryptographic fingerprints.
 
 ---
+<img width="1500" height="1000" alt="file integrity" src="https://github.com/user-attachments/assets/91ce3e42-523b-4971-8354-b5eb1b5b6318" />
+
 
 ## 🚀 Key Features
 
